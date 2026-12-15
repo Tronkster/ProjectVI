@@ -17,7 +17,7 @@
     "postinstall": "node -e \"require(require.resolve('electron/install.js'))\""
   },
   "dependencies": {
-    "@fontsource-variable/archivo": "5.3.0",
+    "@fontsource-variable/archivo": "5.3.1",
     "@fontsource/jetbrains-mono": "5.3.0",
     "@projectvi/shared": "0.2.0",
     "@projectvi/zip": "0.2.0",
